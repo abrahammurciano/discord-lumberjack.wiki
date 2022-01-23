@@ -4,5 +4,5 @@ Welcome to the Discord Lumberjack wiki. Here you can find several tutorials on h
 
 <!-- TODO: write tutorials and link them here -->
 
-- [Getting started]()
+- [Getting started](Getting-Started)
 - [Customising Embeds]()
